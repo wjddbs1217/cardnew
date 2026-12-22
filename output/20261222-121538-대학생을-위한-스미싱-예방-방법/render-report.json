@@ -1,0 +1,49 @@
+{
+  "html": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\design\\cards.html",
+  "out_dir": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images",
+  "expected": 8,
+  "cards": [
+    {
+      "index": 1,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-01.png",
+      "issues": []
+    },
+    {
+      "index": 2,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-02.png",
+      "issues": []
+    },
+    {
+      "index": 3,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-03.png",
+      "issues": []
+    },
+    {
+      "index": 4,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-04.png",
+      "issues": []
+    },
+    {
+      "index": 5,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-05.png",
+      "issues": []
+    },
+    {
+      "index": 6,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-06.png",
+      "issues": []
+    },
+    {
+      "index": 7,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-07.png",
+      "issues": []
+    },
+    {
+      "index": 8,
+      "file": "C:\\Users\\고정윤\\Desktop\\cardnew\\output\\20261222-121538-대학생을-위한-스미싱-예방-방법\\images\\card-08.png",
+      "issues": []
+    }
+  ],
+  "page_issues": [],
+  "ok": true
+}

@@ -1,0 +1,171 @@
+:root {
+  --ink: #18212b;
+  --ink-soft: #4a5562;
+  --paper: #f6f3ec;
+  --navy: #14213d;
+  --accent: #e4572e;
+  --accent-soft: #fbe3da;
+  --line: #d9d3c7;
+  --font: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #8a8f96;
+  font-family: var(--font);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.card {
+  width: 1080px;
+  height: 1080px;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  background: var(--paper);
+  padding: 96px 96px 88px;
+  display: flex;
+  flex-direction: column;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.4;
+}
+
+/* 상단 바: 시리즈 라벨 + 페이지 번호 */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}
+.top .tag { display: flex; align-items: center; gap: 14px; }
+.top .tag::before {
+  content: "";
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+}
+
+.title {
+  font-size: 76px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.text {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-top: 40px;
+}
+
+.stat {
+  font-size: 150px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+  margin-top: 44px;
+}
+.stat small { font-size: 64px; font-weight: 800; letter-spacing: 0; }
+.stat-label {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-top: 14px;
+}
+
+.source {
+  font-size: 24px;
+  color: var(--ink-soft);
+  border-top: 2px solid var(--line);
+  padding-top: 24px;
+  line-height: 1.4;
+}
+
+/* 표지 */
+.card.cover { background: var(--navy); color: #fff; }
+.card.cover .top { color: #b9c2d3; }
+.card.cover .title { font-size: 88px; color: #fff; }
+.card.cover .title em { font-style: normal; color: var(--accent); }
+.card.cover .text { color: #d5dbe6; }
+.cover-icon { width: 180px; height: 180px; margin-bottom: 56px; }
+
+/* 수칙 목록 */
+.rules { list-style: none; margin-top: 48px; display: flex; flex-direction: column; gap: 28px; }
+.rules li {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.4;
+  background: #fff;
+  border-radius: 24px;
+  padding: 30px 36px;
+}
+.rules .num {
+  flex: none;
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 34px;
+  font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* 신고 번호 */
+.numbers { display: flex; gap: 28px; margin-top: 48px; }
+.numbers .box {
+  flex: 1;
+  background: #fff;
+  border-radius: 24px;
+  padding: 32px 36px;
+}
+.numbers .box b {
+  display: block;
+  font-size: 104px;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.1;
+}
+.numbers .box span { font-size: 30px; font-weight: 700; }
+
+/* 정리 카드 */
+.card.closing { background: var(--accent); color: #fff; }
+.card.closing .top { color: #ffe1d6; }
+.card.closing .top .tag::before { background: #fff; }
+.card.closing .title { font-size: 88px; }
+.card.closing .text { color: #fff; }
+
+/* 출처 카드 */
+.refs { list-style: none; margin-top: 56px; display: flex; flex-direction: column; gap: 40px; }
+.refs li {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--ink);
+  padding-left: 28px;
+  border-left: 6px solid var(--accent);
+}
+.refs li span { display: block; color: var(--ink-soft); font-size: 28px; font-weight: 500; margin-top: 8px; }
